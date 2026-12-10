@@ -154,6 +154,17 @@ body {
   margin-left: 1px;
 }
 
+.brand-logo-img {
+  height: 160px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  mix-blend-mode: multiply;
+}
+
 .brand-divider {
   width: 1px;
   height: 24px;
